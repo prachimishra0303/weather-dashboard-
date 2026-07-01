@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav>
+    <h1>Weather Dashboard</h1>
+  </nav>
+
+  <div class="container">
+
+    <h2>Search Weather</h2>
+
+    <input type="text" id="city" placeholder="Enter city">
+
+    <button onclick="getWeather()">Search</button>
+
+    <div id="result" class="weather-box"></div>
+
+  </div>
+
+  <script>
+
+    function getWeather() {
+
+      let city =
+      document.getElementById("city").value;
+
+      if(city == "") {
+
+        document.getElementById("result").innerHTML =
+        "Please enter city name";
+
+      }
+
+      else {
+
+        document.getElementById("result").innerHTML =
+
+        "<h3>" + city + "</h3>" +
+
+        "<p>Temperature: 28°C</p>" +
+
+        "<p>Weather: Cloudy</p>" +
+
+        "<p>Humidity: 65%</p>";
+
+      }
+
+    }
+
+  </script>
+
+</body>
+</html>
